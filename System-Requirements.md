@@ -11,3 +11,5 @@ The wrappers will be used in environments where users work with AML[2] files in 
 The JavaScript wrapper can be used in projects for the JavaScript runtime environment Node.js. Node.js is a JavaScript runtime which is used to build scalable applications in JavaScript [3].
 
 Other parts of the software can be used to validate AML files with a console application. It is also possible to unpack or pack AMLX files. 
+
+![](https://media.discordapp.net/attachments/638340518413205524/640637026974171136/Component_Diagram.png)
