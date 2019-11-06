@@ -12,11 +12,11 @@ The JavaScript wrapper can be used in projects for the JavaScript runtime enviro
 
 Other parts of the software can be used to validate AML files with a console application. It is also possible to unpack or pack AMLX files. 
 
-Figure 1
+![alt text](https://raw.githubusercontent.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/master/PROJECT/Pictures/Diagrams/Component_Diagram.png "Component Diagram")
 
 ## 1.2. Use Cases
 
-Figure 2
+![alt text](https://raw.githubusercontent.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/master/PROJECT/Pictures/Diagrams/aktivitaetsdiagrammJS.png "Aktivitätsdiagramm JS")
 
 ### 1.2.1. <UC.001> C++ Wrapper
 | Related Business Process: | <BP.001>: C++ Wrapper |       
