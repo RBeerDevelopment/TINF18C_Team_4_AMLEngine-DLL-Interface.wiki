@@ -20,17 +20,25 @@ Figure 2
 
 ### 1.2.1. <UC.001> C++ Wrapper
 | Related Business Process: | <BP.001>: C++ Wrapper                                                                           |
-|---------------------------|-------------------------------------------------------------------------------------------------|
 | Use Cases Objective:      | Developer building a C++ project which uses the AML.Engine.dll with the help of the C++ wrapper |
 | System Boundary:          | Project boundaries                                                                              |
 | Precondition:             | AML.Engine.dll has to be available on the system                                                |
 | Postcondition on Success: | It is possible to develop a program, which uses the AML.Engine.dll.                             |
 | Involved Users:           | AML.Engine.dll, wrapper, developer                                                              |
 | Triggering Event:         | Developer wants to import the AML.Engine.dll in their C++ project.
+
 Figure 3
 
 ### 1.2.2. <UC.002> JavaScript Wrapper
-Table
+| Related Business Process: | <BP.002>: JavaScript Wrapper                                                         |
+|---------------------------|--------------------------------------------------------------------------------------|
+| Use Cases Objective:      | Developer wants to use the functionalities from the AML.Engine.dll in a Node project |
+| System Boundary:          | Project boundaries                                                                   |
+| Precondition:             | AML.Engine.dll has to be available, wrapper has to be imported into project.         |
+| Postcondition on Success: | It is possible to run the Node project, which uses the AML.Engine.dll                |
+| Involved Users:           | AML.Engine.dll, wrapper, developer                                                   |
+| Triggering Event:         | Developer wants to import the AML.Engine.dll in their Node project. 
+
 Figure 4
 
 ### 1.2.3. <UC.003> Validation in a Console Application
