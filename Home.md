@@ -7,11 +7,13 @@
  
 
  
-## Customer: Rentschler & Ewertz
+## Customer: 
+             Rentschler & Ewertz
              Rotebühlplatz 41
              70178 Stuttgart
                     	
-Supplier:    Team 4: Joshua, Kevin, Krister, Lucas, Markus, Robin
+## Supplier:    
+             Team 4: Joshua, Kevin, Krister, Lucas, Markus, Robin
              Rotebühlplatz 41
              70178 Stuttgart
 
