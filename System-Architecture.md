@@ -71,15 +71,44 @@ The C++ wrapper documentation has no architectural model, because it is only a d
 | System requirements covered 	| LF10, LF20                                     	|
 | Service                     	| Supporting the developer to compile their code 	|
 | Interfaces                  	|                                                	|
-| External Data               	| AML.Engine.dll<br>AML File                     	|
+| External Data               	| * AML.Engine.dll<br>* AML File                     	|
 | Storage Location            	| Not applicable                                 	|
 | Open Points                 	| Possibility for compiling with gcc compiler    	|
 
 
 ## <MOD.020>: JS Wrapper
 
+| <MOD.010> 	| C++ wrapper 	|
+|-----------------------------	|-------------------------------------------------------------------------------------------	|
+| System requirements covered 	| LF10, LF20 	|
+| Service 	| Supporting the developer to compile their code 	|
+| Interfaces 	|  	|
+| External Data 	| AML.Engine.dll<br>AML File 	|
+| Storage Location 	| Not applicable 	|
+| Open Points 	| Possibility for compiling with gcc compiler 	|
+
 ## <MOD.030>: Console Application
+
+| <MOD.030>                   	| Console Application                                                                       	|
+|-----------------------------	|-------------------------------------------------------------------------------------------	|
+| System requirements covered 	| LF50, LF60, LF70                                                                          	|
+| Service                     	| <br>Loading of AML files and AMLX files<br>Validation and (un-)packing of AML /AMLX files 	|
+| Interfaces                  	| Windows Command Prompt                                                                    	|
+| External Data               	| AML.Engine.dll<br>AML file<br>AMLX file                                                   	|
+| Storage Location            	| <br>In a windows directory                                                                	|
+| Open Points                 	
+
+
 ## <MOD.031>: Console Application - Program class
+
+| <MOD.031>                   	| Console Application: Program class      	|
+|-----------------------------	|-----------------------------------------	|
+| System requirements covered 	| LF50                                    	|
+| Service                     	| Loading of AML and AMLX files           	|
+| Interfaces                  	| Windows Command Prompt                  	|
+| External Data               	| AML.Engine.dll<br>AML file<br>AMLX file 	|
+| Storage Location            	| <br>Specified in <MOD.030>              	|
+| Open Points                 	|                                         	|
 ## <MOD.032>: Console Application - Validator class
 ## <MOD.033>: Console Application - (De-)Compressor
 
