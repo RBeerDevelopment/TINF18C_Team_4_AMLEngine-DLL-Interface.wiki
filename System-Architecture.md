@@ -67,15 +67,14 @@ The C++ wrapper documentation has no architectural model, because it is only a d
 ## <MOD.010>: C++ Wrapper
 
 | <MOD.010>                   	| C++ wrapper                                    	|
+|-----------------------------	|------------------------------------------------	|
 | System requirements covered 	| LF10, LF20                                     	|
 | Service                     	| Supporting the developer to compile their code 	|
 | Interfaces                  	|                                                	|
 | External Data               	| AML.Engine.dll<br>AML File                     	|
 | Storage Location            	| Not applicable                                 	|
 | Open Points                 	| Possibility for compiling with gcc compiler    	|
-|                             	|                                                	|
-|                             	|                                                	|
-|                             	|                                                	|
+
 
 ## <MOD.020>: JS Wrapper
 
