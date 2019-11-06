@@ -19,7 +19,14 @@ Figure 1
 Figure 2
 
 ### 1.2.1. <UC.001> C++ Wrapper
-Table 
+| Related Business Process: | <BP.001>: C++ Wrapper                                                                           |
+|---------------------------|-------------------------------------------------------------------------------------------------|
+| Use Cases Objective:      | Developer building a C++ project which uses the AML.Engine.dll with the help of the C++ wrapper |
+| System Boundary:          | Project boundaries                                                                              |
+| Precondition:             | AML.Engine.dll has to be available on the system                                                |
+| Postcondition on Success: | It is possible to develop a program, which uses the AML.Engine.dll.                             |
+| Involved Users:           | AML.Engine.dll, wrapper, developer                                                              |
+| Triggering Event:         | Developer wants to import the AML.Engine.dll in their C++ project.
 Figure 3
 
 ### 1.2.2. <UC.002> JavaScript Wrapper
