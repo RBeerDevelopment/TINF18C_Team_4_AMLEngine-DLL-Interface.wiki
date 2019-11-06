@@ -209,7 +209,7 @@ Not applicable for this project.
 |   Abbreviation      | Description           	|
 |:-------------------:	|----------------------------------------------------------------------------------------------------------------------------------------	|
 
-|         :NET        	| <br>The .NET Framework is a software development and<br>runtime developed by Microsoft for Microsoft Windows.                          	|
+|  NET        	| <br>The .NET Framework is a software development and<br>runtime developed by Microsoft for Microsoft Windows.                          	|
 | AML                 	| Automation Markup Language is an open standard data format for storing and exchanging plant planning data.                             	|
 | AMLX                	| Multiple files can be stored compressed in an AML-Container (.amlx).                                                                   	|
 | C++                 	| C++ is an extension of the<br> <br><br>C programming language.                                                                         	|
