@@ -59,7 +59,7 @@ The C++ wrapper documentation has no architectural model, because it is only a d
 
 
 # System Design
-[BILD]
+![alt text](https://raw.githubusercontent.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/master/PROJECT/Pictures/Diagrams/Component_Diagram.png "Component Diagram")
 
 
 # Subsystem Specifications
