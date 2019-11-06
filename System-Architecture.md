@@ -139,7 +139,7 @@ Only applicable to the console application. Files shall be compressed and stored
 
 The user interface for the console application is specified in the <MOD-030>.
 
-##Ergonomy
+## Ergonomy
 
 Not applicable for this project.
 
@@ -151,7 +151,7 @@ Not applicable for this project.
 
 Not applicable for this project.
 
-##Communication with other IT-Systems
+## Communication with other IT-Systems
 
 For the wrappers the communication will be handled by the developer, who uses them. 
 The console application has no communication with other IT-Systems.
