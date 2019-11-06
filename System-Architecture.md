@@ -78,14 +78,14 @@ The C++ wrapper documentation has no architectural model, because it is only a d
 
 ## <MOD.020>: JS Wrapper
 
-| <MOD.010> 	| C++ wrapper 	|
-|-----------------------------	|-------------------------------------------------------------------------------------------	|
-| System requirements covered 	| LF10, LF20 	|
-| Service 	| Supporting the developer to compile their code 	|
-| Interfaces 	|  	|
-| External Data 	| AML.Engine.dll<br>AML File 	|
-| Storage Location 	| Not applicable 	|
-| Open Points 	| Possibility for compiling with gcc compiler 	|
+| <MOD.020>                   	| JS wrapper                                                                               	|
+|-----------------------------	|------------------------------------------------------------------------------------------	|
+| System requirements covered 	| LF30, LF40                                                                               	|
+| Service                     	| Enabling the developer to use the functions of the AML.Engine.dll in their Node Project. 	|
+| Interfaces                  	| JavaScript functions which provide the same functionalities as the AMLEngine.            	|
+| External Data               	| AML.Engine.dll<br>AML file<br>Edge module                             ****                   	|
+| Storage Location            	| <br>In a windows directory                                                               	|
+| Open Points                 	|                                                                                          	|
 
 ## <MOD.030>: Console Application
 
@@ -110,8 +110,24 @@ The C++ wrapper documentation has no architectural model, because it is only a d
 | Storage Location            	| <br>Specified in <MOD.030>              	|
 | Open Points                 	|                                         	|
 ## <MOD.032>: Console Application - Validator class
+| <MOD.032>                   	| Console Application - Validator class                       	|
+|-----------------------------	|-------------------------------------------------------------	|
+| System requirements covered 	| LF70                                                        	|
+| Service                     	| Validates AML files                                         	|
+| Interfaces                  	| Function to validate CAEXDocuments and print error messages 	|
+| External Data               	| CAEXDocuments stored in memory                              	|
+| Storage Location            	| Specified in <MOD.030>                                      	|
+| Open Points                 	|                                                             	|
 ## <MOD.033>: Console Application - (De-)Compressor
 
+| <MOD.033>                   	| Console Application - (De-)Compressor                                             	|
+|-----------------------------	|-----------------------------------------------------------------------------------	|
+| System requirements covered 	| LF60                                                                              	|
+| Service                     	| Enabling the user to compress, decompress, load and store AML files or AMLX files 	|
+| Interfaces                  	| Function to compress or decompress files.                                         	|
+| External Data               	| AML.Engine.dll<br>AML files<br>AMLX file                                          	|
+| Storage Location            	| Specified in <MOD.030>                                                            	|
+| Open Points                 	|                                                                                   	|
 
 # Technical Concepts
 
