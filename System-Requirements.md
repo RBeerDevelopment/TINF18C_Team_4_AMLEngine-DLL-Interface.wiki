@@ -16,7 +16,7 @@ Other parts of the software can be used to validate AML files with a console app
 
 ## 1.2. Use Cases
 
-![alt text](https://raw.githubusercontent.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/master/PROJECT/Pictures/Diagrams/aktivitaetsdiagrammJS.png "Aktivitätsdiagramm JS")
+![alt text](https://raw.githubusercontent.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/master/PROJECT/Pictures/Diagrams/usecases_CA_JS_C++.png "Logo usecases CA JS C++")
 
 ### 1.2.1. <UC.001> C++ Wrapper
 | Related Business Process: | <BP.001>: C++ Wrapper |       
@@ -28,7 +28,7 @@ Other parts of the software can be used to validate AML files with a console app
 | Involved Users:           | AML.Engine.dll, wrapper, developer                                                              |
 | Triggering Event:         | Developer wants to import the AML.Engine.dll in their C++ project.
 |
-Figure 3
+![alt text](https://raw.githubusercontent.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/master/PROJECT/Pictures/Diagrams/c.png "c.png")
 
 ### 1.2.2. <UC.002> JavaScript Wrapper
 
@@ -41,7 +41,7 @@ Figure 3
 | Involved Users:           | AML.Engine.dll, wrapper, developer                                                   |
 | Triggering Event:         | Developer wants to import the AML.Engine.dll in their Node project.                  |
 
-Figure 4
+![alt text](https://raw.githubusercontent.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/master/PROJECT/Pictures/Diagrams/aktivitaetsdiagrammJS.png "Aktivitätsdiagramm JS")
 
 ### 1.2.3. <UC.003> Validation in a Console Application
 
@@ -54,7 +54,7 @@ Figure 4
 | Involved Users:           | AML/AMLX file, console application, user                                     |
 | Triggering Event:         | User wants to validate AML file                                              |
 
-Figure 5
+![alt text](https://raw.githubusercontent.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/master/PROJECT/Pictures/Diagrams/aktivitaetsdiagrammValidation.png "Aktivitätsdiagramm Validation")
 
 ### 1.2.4. <UC.004> Packing and Unpacking in a Console Application
 
@@ -67,8 +67,7 @@ Figure 5
 | Involved Users:           | AML/AMLX file, console application, user                                                                                                    |
 | Triggering Event:         | User wants to pack or unpack AML files.                                                                                                     |    
 
-Figure 6
-
+![alt text](https://raw.githubusercontent.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/master/PROJECT/Pictures/Diagrams/aktivitaetsdiagrammPacking.png "Aktivitätsdiagramm Packing")
 
 # 2. Product Requirements
 
@@ -134,7 +133,7 @@ The console application shall be able to parse and validate AML files. If it det
 
 # 3. Product Data
 
-Figure 7
+![alt text](https://raw.githubusercontent.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/master/PROJECT/Pictures/Diagrams/coponentDiagDatenfluss.png "Component Diagram Datenfluss")
 
 ## 3.1. /LD10/AML file
 
