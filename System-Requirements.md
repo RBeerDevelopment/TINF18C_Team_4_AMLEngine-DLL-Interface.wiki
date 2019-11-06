@@ -1,15 +1,132 @@
-# Introduction
+# 1. Introduction
 
 The goal of this project is to develop software which facilitates the usage of the AMLEngine[1] in the programming languages C++ and JavaScript.
 In the case of JavaScript to achieve this, the functionality should be provided in the form of code, which can be used in other projects to interface with the AML.Engine.dll. For C++ however, the wrapper is a collection of instructions and examples on how to use the AMLEngine not the creation of code with which other software interfaces. 
 The application also provides a console application tool, which validates AML files and (de)compresses AMLX files.
 
 
-# Product Environment
+## 1.1. Product Environment
 
 The wrappers will be used in environments where users work with AML[2] files in programming languages other than C#. The source code aims to provide information on how the functionality can be used in JavaScript and C++. 
 The JavaScript wrapper can be used in projects for the JavaScript runtime environment Node.js. Node.js is a JavaScript runtime which is used to build scalable applications in JavaScript [3].
 
 Other parts of the software can be used to validate AML files with a console application. It is also possible to unpack or pack AMLX files. 
 
-![](https://media.discordapp.net/attachments/638340518413205524/640637026974171136/Component_Diagram.png)
+Figure 1
+
+## 1.2. Use Cases
+
+Figure 2
+
+### 1.2.1. <UC.001> C++ Wrapper
+Table 
+Figure 3
+
+### 1.2.2. <UC.002> JavaScript Wrapper
+Table
+Figure 4
+
+### 1.2.3. <UC.003> Validation in a Console Application
+Table
+Figure 5
+
+### 1.2.4. <UC.004> Packing and Unpacking in a Console Application
+Table
+Figure 6
+
+
+# 2. Product Requirements
+
+The following functionalities shall be supported by the system.
+
+## 2.1. /LF10/C++ Functions
+
+The C++ wrapper should enable developers to use all the functions of the AML.Engine.dll in their C++ project
+
+Table
+
+## 2.2. /LF20/C++ usability
+
+It should be possible to compile the C++ project using the Microsoft C++ compiler and (optionally) the GNU compiler[5].
+
+Table
+
+## 2.3. /LF30/Javascript Functions
+
+The JavaScript wrapper should enable developers to use all the functions of the AML.Engine.dll in their Node.js project.  
+
+Table
+
+## 2.4. /LF40/Javascript Usability
+
+The project shall be able to be run in the JavaScript runtime environment Node.js. 
+
+Table
+
+## 2.5. /LF50/Import
+
+The console application shall be able to read AML Files and import the important data from it. The Files will be provided by the User through a PATH parameter. Then the Application should access the File and extract the Information.
+
+Table
+
+## 2.6. /LF60/(De-)Compression
+
+The console application shall be able to Decompress AMLX files, which would be provided by the User. After that the Application imports the data from the extracted directory. 
+The console application shall be able to compress AML files, which would be provided by the User and save it to a specified directory.
+
+Table
+
+## 2.7. /LF70/Validation
+
+The console application shall be able to parse and validate AML files. If it detects any errors in the AML file, it will print out the line number the error occurred on and the error itself. The information, given by the program, should help the User to fix the validation problem within an appropriate time range.
+
+Table
+
+# 3. Product Data
+
+Figure 7
+
+## 3.1. /LD10/AML file
+
+The Systems should be able to use and import AML files by specifying the filepath. The valid path to these files will be provided by the user.
+
+## 3.2. /LD20/AMLX file
+
+The console application should read and decompress AMLX files into AML files. The console application should be able to compress multiple AML, and AML related, files into AMLX files.
+
+# 4. Non-Functional Requirements
+
+## 4.1. /NF10/Documentation
+
+The documentation for each wrapper shall contain sufficient information for a developer to be able to start using the wrapper in their project. This includes a short introduction into the usage of the wrapper as well as some code samples. All supported functions and troubleshooting information will be available in a wiki.
+
+
+## 4.2. /NF20/Installation
+The console application should be able to run without any installation.
+
+## 4.3. /NF30/Console Application Usability (optional)
+The console application shall provide an easy to understand user interface which makes simple to select the desired options and parameters.
+
+## 4.4. /NF40/Files
+The console application shall support AML files and AMLX files.The wrappers shall support AML files.
+
+## 4.5. /NF50/System Environment
+The wrapper shall run under the Windows 7 operating system and newer windows versions. Furthermore, the wrapper and the console application need the already imported Aml.Engine.dll.
+
+## 4.6. /NF60/Dependencies
+The library should have no external dependencies besides the .NET Framework or Node.js respectively and the AML.Engine.dll.
+
+## 4.7. /NF70/License 
+The software shall be published under the MIT license[6].
+
+# 5. References
+
+[1] AMLEngine - https://github.com/AutomationML/AMLEngine2.1/
+[2] AutomationML consortium: Whitepaper AutomationML. Part 1 - Architecture and general requirements.
+[3] JavaScript runtime environment Node.js - https://nodejs.org/
+[4] XML - https://www.w3.org/TR/xml/
+[5] CAEX - https://www.plt.rwth-aachen.de/cms/PLT/Forschung/Projekte2/~ejwy/CAEX_IEC_62424/ 
+[5] GCC/GNU - https://gcc.gnu.org/ 
+[6] MIT license - https://choosealicense.com/licenses/mit/
+
+# 6. Glossary
