@@ -32,9 +32,6 @@ Figure 3
 
 ### 1.2.2. <UC.002> JavaScript Wrapper
 
-
-
-
 | Related Business Process: | <BP.002>: JavaScript Wrapper                                                         |
 |---------------------------|-------------------------------------------------------------------------------------|
 | Use Cases Objective:      | Developer wants to use the functionalities from the AML.Engine.dll in a Node project |
@@ -47,11 +44,29 @@ Figure 3
 Figure 4
 
 ### 1.2.3. <UC.003> Validation in a Console Application
-Table
+
+| Related Business Process: | <BP.003>: Console Application                                                |
+|---------------------------|------------------------------------------------------------------------------|
+| Use Cases Objective:      | With help of a console application an AML file will be validated.            |
+| System Boundary:          | Console application                                                          |
+| Precondition:             | Program has to be installed correctly.                                       |
+| Postcondition on Success: | In case of failure, a helpful error message will be printed in the terminal. |
+| Involved Users:           | AML/AMLX file, console application, user                                     |
+| Triggering Event:         | User wants to validate AML file                                              |
+
 Figure 5
 
 ### 1.2.4. <UC.004> Packing and Unpacking in a Console Application
-Table
+
+| Related Business Process: | <BP.003>: Console Application                                                                                                               |
+|---------------------------|---------------------------------------------------------------------------------------------------------------------------------------------|
+| Use Cases Objective:      | With the help of a console application multiple AML files will be packed into an AMLX file or an AMLX file will be unpacked into AML files. |
+| System Boundary:          | Console application                                                                                                                         |
+| Precondition:             | Program has to be downloaded to the system. AML files and AMLX file has to be valid.                                                        |
+| Postcondition on Success: | Files are packed or unpacked correctly.                                                                                                     |
+| Involved Users:           | AML/AMLX file, console application, user                                                                                                    |
+| Triggering Event:         | User wants to pack or unpack AML files.                                                                                                     |    
+
 Figure 6
 
 
@@ -63,44 +78,59 @@ The following functionalities shall be supported by the system.
 
 The C++ wrapper should enable developers to use all the functions of the AML.Engine.dll in their C++ project
 
-Table
+| Input field    | Value Range               |
+|----------------|---------------------------|
+| AML.Engine.dll | Library to import and use |
 
 ## 2.2. /LF20/C++ usability
 
 It should be possible to compile the C++ project using the Microsoft C++ compiler and (optionally) the GNU compiler[5].
 
-Table
+| Input field     | Value Range                              |
+|-----------------|------------------------------------------|
+| C++ source code | The source code which has to be compiled |
 
 ## 2.3. /LF30/Javascript Functions
 
 The JavaScript wrapper should enable developers to use all the functions of the AML.Engine.dll in their Node.js project.  
 
-Table
+| Input field        | Value Range                                          |
+|--------------------|------------------------------------------------------|
+| JavaScript wrapper | The JavaScript wrapper which uses the AML.Engine.dll |
 
 ## 2.4. /LF40/Javascript Usability
 
 The project shall be able to be run in the JavaScript runtime environment Node.js. 
 
-Table
+| Input field    | Value Range                                 |
+|----------------|---------------------------------------------|
+| JS source code | The source code which should run in Node.js |
 
 ## 2.5. /LF50/Import
 
 The console application shall be able to read AML Files and import the important data from it. The Files will be provided by the User through a PATH parameter. Then the Application should access the File and extract the Information.
 
-Table
+| Input field | Value Range          |
+|-------------|----------------------|
+| PATH        | Location of AML file |
 
 ## 2.6. /LF60/(De-)Compression
 
 The console application shall be able to Decompress AMLX files, which would be provided by the User. After that the Application imports the data from the extracted directory. 
 The console application shall be able to compress AML files, which would be provided by the User and save it to a specified directory.
 
-Table
+| Input field    | Value Range                                |
+|----------------|--------------------------------------------|
+| PATH           | Location of AMLX file or AML files         |
+| DIRECTORY PATH | Location where the result should be stored |
 
 ## 2.7. /LF70/Validation
 
 The console application shall be able to parse and validate AML files. If it detects any errors in the AML file, it will print out the line number the error occurred on and the error itself. The information, given by the program, should help the User to fix the validation problem within an appropriate time range.
 
-Table
+| Input field | Value Range          |
+|-------------|----------------------|
+| PATH        | Location of AML file |
 
 # 3. Product Data
 
