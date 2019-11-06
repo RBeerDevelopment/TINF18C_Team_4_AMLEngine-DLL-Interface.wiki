@@ -122,11 +122,18 @@ The software shall be published under the MIT license[6].
 # 5. References
 
 [1] AMLEngine - https://github.com/AutomationML/AMLEngine2.1/
+
 [2] AutomationML consortium: Whitepaper AutomationML. Part 1 - Architecture and general requirements.
+
 [3] JavaScript runtime environment Node.js - https://nodejs.org/
+
 [4] XML - https://www.w3.org/TR/xml/
-[5] CAEX - https://www.plt.rwth-aachen.de/cms/PLT/Forschung/Projekte2/~ejwy/CAEX_IEC_62424/ 
+
+[5] CAEX - https://www.plt.rwth-aachen.de/cms/PLT/Forschung/Projekte2/~ejwy/CAEX_IEC_62424/
+ 
 [5] GCC/GNU - https://gcc.gnu.org/ 
+
 [6] MIT license - https://choosealicense.com/licenses/mit/
+
 
 # 6. Glossary
