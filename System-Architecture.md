@@ -7,7 +7,6 @@ The application also provides a console application tool, which validates and (d
 
 
 # System Overview
-
 ## System environment
 
 The different parts of the system are used in several environments. The wrappers are used in software projects by developers to access the functionality of the AML.Engine.dll. The console application on the other hand is run in an environment where a user wants to use it together with an AML file.
