@@ -8,10 +8,21 @@ This project contains multiple develop branches, one for each module. Those bran
 
 ## Feature Branches
 ### Naming scheme: feature/_feature-name_
-# Workflow
-1. A developer starts working on a feature. All changes are commited to a fork 
+Feature branches are created for every new feature a developer works on. They are created from the respective develop branch of the module the feature is intended for. Each developer is responsible for their own feature branch. The developer can then create a merge request, once the feature is implemented. The branch can then be merged and deleted after another developer reviewed all changes.
 
-# Devoloper Setups
+## Commits
+Commit messages should be short and precise. They should summarize all changes made in the commit. 
+
+# Workflow
+1. A developer wants to implement a new feature. He creates a new feature-branch from the develop branch of the module he is trying to work on.
+2. After the developer is finished implementing his feature he makes sure that his code is formatted according to our style guide and that it contains all necessary comments to make his code and his changes understandable.
+3. He then creates a merge request and assigns it to another developer. The other developer then reviews the code and either merges the branch or he 
+
+# Developer Setups
+_`If there are specific and not obvious setup steps required to get the project to work on a local machine, please mention all of them here.`_
+
 ## <MOD.020>: JS Wrapper
 
 ## <MOD.030>: Console Application
+
+# Style Guide
