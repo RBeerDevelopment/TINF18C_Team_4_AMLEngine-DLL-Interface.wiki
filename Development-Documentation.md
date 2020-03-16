@@ -11,7 +11,7 @@ This project contains multiple develop branches, one for each module. Those bran
 Feature branches are created for every new feature a developer works on. They are created from the respective develop branch of the module the feature is intended for. Each developer is responsible for their own feature branch. The developer can create a merge request, once the feature is implemented. The branch can then be merged and deleted after another developer reviewed all changes. Minor changes such as modifications to the _.gitignore_ or the _readme_ that don't have to be reviewed can be made without creating a new feature branch.
 
 ## Commits
-Commit messages should be short and precise. They should summarize all changes made in the commit. 
+Commit messages should be short and precise. They should summarize all changes made in the commit. Commit messages such as "test" or "stuff", are not allowed.
 
 ## Graph
 ________________________________________________ master<br />
