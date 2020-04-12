@@ -137,7 +137,7 @@ Only applicable to the console application. Files shall be compressed and stored
 
 ## User Interface
 
-The user interface for the console application is specified in the <MOD-030>.
+The user interface for the console application is specified in the MOD-030.
 
 ## Ergonomy
 
@@ -163,12 +163,12 @@ The console application executable needs to be downloaded to the users device.
 
 ## Data Validation
 
-The data validation is specified in the <MOD-032>.
+The data validation is specified in the MOD-032.
 
 ## Exception Handling
 
 For the JavaScript wrapper errors will be passed through to the developer and not handled by the wrapper itself.
-The console application will throw exceptions when the file is invalid. Further specified in <MOD-030>.
+The console application will throw exceptions when the file is invalid. Further specified in MOD-030.
 
 ## Logging
 
@@ -177,7 +177,7 @@ Not applicable for this project.
 ## Configurability
 
 Not applicable for the wrappers.
-Configurability will be handled through parameters in the console application.
+Configurability will be handled through the options menu in the console application.
 
 ## Parallelisation
 
