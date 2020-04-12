@@ -39,6 +39,7 @@ _`If there are specific and not obvious setup steps required to get the project 
 ## <MOD.020>: JS Wrapper
 
 ## <MOD.030>: Console Application
+_`No further setup informations are needed for the use with Visual Studio Community or Enterprise Edition.`_
 
 # Style Guide
 _tbd_
