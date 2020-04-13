@@ -211,7 +211,7 @@ Not applicable for this project.
 |         NET            | <br>The .NET Framework is a software development and<br>runtime developed by Microsoft for Microsoft Windows.                              |
 | AML                     | Automation Markup Language is an open standard data format for storing and exchanging plant planning data.                                 |
 | AMLX                    | Multiple files can be stored compressed in an AML-Container (.amlx).                                                                       |
-| C++                     | C++ is an extension of the<br> <br><br>C programming language.                                                                             |
+| C++                     | C++ is an extension of the C programming language.                                                                             |
 | CAEX                    | Computer Aided Engineering Exchange                                                                                                        |
 | CLI                     | The Console Application Interface from Microsoft Windows.                                                                                  |
 | DLL                     | Dynamic Link Library is a file format used to store precompiled code                                                                       |
