@@ -4,4 +4,4 @@
   - [System Architecture](https://github.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/wiki/System-Architecture)
   - [System Testing](https://github.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/wiki/System-Testing)
   - Module documentation
-    - [C++ Wrapper documentation](./module_c++_wrapper.md)
+    - [C++ Wrapper documentation](https://github.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/wiki/module_c++_wrapper)
