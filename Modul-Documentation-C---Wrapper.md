@@ -1,16 +1,3 @@
-Inhalt as Readme (wendet sich an Entwickler):
-Kurzbeschreibung des Moduls, Modulkontext (kurz 1-2 Sätze)
-Requirements -> enthält Funktionen etc.
-Dependencies (welche dll? welche packages? edge.js version XXX)
-Kommunikation zwischen Modulen (Interfaces)
-enthält technische Dokumentation (Funktionsbeschreibung, Variablen, Filestruktur (wo dll, was macht die file)
-keine 
-
-/ ## Technical documentation
-/## Environment
-
-Link auf wrapper in github einbauen unten!
-
 # C++ Wrapper
 ## Introduction
 This module should help a developer with a simple example.
@@ -37,4 +24,4 @@ Nevertheless, here is the list:
 ## Technical overview
 This module is fully written in markdown.
 The recommended entry point is the introduction main file.
-The overall structure of the wrapper is explained there. 
+The overall structure of the wrapper is explained there.
