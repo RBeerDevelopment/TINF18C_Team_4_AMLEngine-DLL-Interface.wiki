@@ -87,8 +87,8 @@ The C++ wrapper documentation has no architectural model, because it is only a d
 | Storage Location            	| In a windows directory                                                               	|
 | Open Points                 	|                                                                                          	|
 
-## <MOD.021>: JS Node Package
-| <MOD.021>                   	| JS Node Package                                                                               	|
+## <MOD.021>: Node Package
+| <MOD.021>                   	| Node Package                                                                               	|
 |-----------------------------	|------------------------------------------------------------------------------------------	|
 | System requirements covered 	| LF30, LF40                                                                               	|
 | Service                     	| Accessing the functions inside of the adapter.dll |
