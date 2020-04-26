@@ -11,7 +11,7 @@ The most important function is the validate Function in the Validator.cs file. T
 | "Validator (Konstruktor)" |  This Funktion creates a new Validator Object, that can validate AML-Documents.|
 | "validate" | This Functions validates and corrects the given AML-Document |
 
-There's two parameters to give to this Invoke function:
+There's three parameters to give to this validate function:
 | Parameter   | Prameter Description |
 |-------------|-------------------------------------------------------------------------------------------------|
 | doc | This contains the AML Document (wrapped in the CAEXDocument Class of the AML-Engine) that should be validated. |
