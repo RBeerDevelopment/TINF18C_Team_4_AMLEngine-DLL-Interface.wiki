@@ -5,7 +5,7 @@
   - [System Testing](https://github.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/wiki/System-Testing)
   - Module documentation
     - [<MOD.010> C++ Wrapper documentation](https://github.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/wiki/Module%20Documentation%20C++%20Wrapper)
-    - [<MOD.021> Node Package Documentation](https://github.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/wiki/-MOD.021-:-Node-Package-Documentation)
+    - [<MOD.021> Node Package Documentation](https://github.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/wiki/MOD.021-:-Node-Package-Documentation)
     - [<MOD.022> C# Adapter DLL Documentation](https://github.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/wiki/MOD.022-:-C%23-Adapter-DLL-Documentation)
     - [<MOD.031>: Console Application - Program class](https://github.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/wiki/MOD.031-:-Console-Application---Program-class)
     - [<MOD.032>: Console Application - Validator class](https://github.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/wiki/MOD.032-:-Console-Application---Validator-class)
