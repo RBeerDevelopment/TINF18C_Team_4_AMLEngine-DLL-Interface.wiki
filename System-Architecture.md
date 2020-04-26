@@ -84,7 +84,17 @@ The C++ wrapper documentation has no architectural model, because it is only a d
 | Service                     	| Enabling the developer to use the functions of the AML.Engine.dll in their Node Project. 	|
 | Interfaces                  	| JavaScript functions which provide the same functionalities as the AMLEngine.            	|
 | External Data               	| AML.Engine.dll<br>AML file<br>Edge module                             ****                   	|
-| Storage Location            	| <br>In a windows directory                                                               	|
+| Storage Location            	| In a windows directory                                                               	|
+| Open Points                 	|                                                                                          	|
+
+## <MOD.021>: JS Node Package
+| <MOD.021>                   	| JS Node Package                                                                               	|
+|-----------------------------	|------------------------------------------------------------------------------------------	|
+| System requirements covered 	| LF30, LF40                                                                               	|
+| Service                     	| Accessing the functions inside of the adapter.dll |
+| Interfaces                  	| Inter-process-communication using Edge.js            	|
+| External Data               	| Adapter.dll<br>Edge module                             ****                   	|
+| Storage Location            	| On the NPM package repository |
 | Open Points                 	|                                                                                          	|
 
 ## <MOD.030>: Console Application
@@ -95,7 +105,7 @@ The C++ wrapper documentation has no architectural model, because it is only a d
 | Service                     	| <br>Loading of AML files and AMLX files<br>Validation and (un-)packing of AML /AMLX files 	|
 | Interfaces                  	| Windows Command Prompt                                                                    	|
 | External Data               	| AML.Engine.dll<br>AML file<br>AMLX file                                                   	|
-| Storage Location            	| <br>In a windows directory                                                                	|
+| Storage Location            	| In a windows directory                                                                	|
 | Open Points                 	
 
 
