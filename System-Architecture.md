@@ -97,6 +97,18 @@ The C++ wrapper documentation has no architectural model, because it is only a d
 | Storage Location            	| On the NPM package repository |
 | Open Points                 	|                                                                                          	|
 
+
+## <MOD.022>: C# Adapter DLL
+
+| <MOD.010>                   	| C# Adapter DLL                                 	|
+|-----------------------------	|------------------------------------------------	|
+| System requirements covered 	| LF30, LF40                                    	|
+| Service                     	| Providing a DLL to have easy access to the AML.Engine.dll functionalities.  	|
+| Interfaces                  	| Function to handle several AML.Engine.dll functionality calls from node project.                                               	|
+| External Data               	| AML.Engine.dll<br>AML file                     	|
+| Storage Location            	| As part of <MOD.020>                                	|
+| Open Points                 	|    	|
+
 ## <MOD.030>: Console Application
 
 | <MOD.030>                   	| Console Application                                                                       	|
