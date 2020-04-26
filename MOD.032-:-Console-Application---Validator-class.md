@@ -3,7 +3,7 @@ In this project, this module is used as the Class that Validates a given AML Doc
 
 ## Technical overview
 ### File Structure
-This module includes just the Validator class File. Other Files can be Used to interact with the Program but they dont have to.
+This module includes just the Validator class File. Also a AML-File needs to exists somewhere on the Users connected Drives.
 ### Important Functions and Variables  
 The most important function is the Main function in the Program.cs file. These are the current methods to invoke:  
 | Function name              | Description                        |
