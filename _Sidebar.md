@@ -6,3 +6,4 @@
   - Module documentation
     - [<MOD.010> C++ Wrapper documentation](https://github.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/wiki/Module%20Documentation%20C++%20Wrapper)
     - [<MOD.021> Node Package Documentation](https://github.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/wiki/-MOD.021-:-Node-Package-Documentation)
+    - [<MOD.022> C# Adapter DLL Documentation](https://github.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/wiki/MOD.022-:-C%23-Adapter-DLL-Documentation)
