@@ -1,5 +1,5 @@
 ## Communication with other modules/Interface  
-In this project, this module is used as the Main Class. It only Communicates with the Console and other Standart C# Objects over its COM-Interfaces.
+In this project, this module is used as the Main Class. It Communicates with the Console and other Standart C# Objects over its COM-Interfaces. Also it Communicates with the Validation and (De-)Compression Object over their public Functions.
 
 ## Technical overview
 ### File Structure
@@ -10,7 +10,7 @@ The most important function is the Main function in the Program.cs file. These a
 |----------------------------|------------------------------------|
 | "main" |  This Function starts the Functionality of the Commandline Application.|
 
-There's two parameters to give to this Invoke function:
+There's one parameters to give to this Invoke function:
 | Parameter   | Prameter Description |
 |-------------|-------------------------------------------------------------------------------------------------|
 | args | This contains the Start Parameters to pre configure the Functionality of the Console Application. |
