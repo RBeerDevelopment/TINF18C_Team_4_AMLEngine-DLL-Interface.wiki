@@ -10,7 +10,7 @@ The most important function is the Main function in the Program.cs file. These a
 |----------------------------|------------------------------------|
 | "main" |  This Function starts the Functionality of the Commandline Application.|
 
-There's one parameters to give to this Invoke function:
+There's one parameters to give to this Main function:
 | Parameter   | Prameter Description |
 |-------------|-------------------------------------------------------------------------------------------------|
 | args | This contains the Start Parameters to pre configure the Functionality of the Console Application. |
