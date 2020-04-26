@@ -20,5 +20,8 @@ In order to use this module the following prerequisites should be met:
 This module depends on the Edge.js NPM-Module and on all of its dependencies. Edge.js Version 13.0.1 was used during development.
 
 # Interfaces
-insert module overview picture here
+Edge.js is used as an interface between this module and the C# Adapter. The only data passed between those two modules are function names and function parameters. This data is used to call specific functions of the AMLEngine.dll.
+
 # Technical Overview
+This module is only made up of one important file, which defines, how a function call using Edge.js and our adapter is made. This file also contains library of all supported functions, which helps the developer by declaring which parameters are required.<br />
+As a reminder, a guide on how to use this module can be found [here](https://www.npmjs.com/package/amlenginewrapper/v/1.0.1).
