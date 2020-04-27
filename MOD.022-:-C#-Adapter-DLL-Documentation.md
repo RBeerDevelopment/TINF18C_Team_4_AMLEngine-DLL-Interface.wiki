@@ -4,10 +4,13 @@ This module provides a helper DLL to the node package of this project (<MOD.021>
  
 ## Requirements
 This module implements parts of LF30 and LF40.  
-LF30 describes the possibility to use AMLEngine.dll functions from within a JavaScript project.  
-LF40 describes the possibility to be used with JavaScript.
+* [LF30](https://github.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/wiki/System-Requirements#23-lf30javascript-functions) describes the possibility to use AMLEngine.dll functions from within a JavaScript project.  
+* [LF40](https://github.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/wiki/System-Requirements#23-lf30javascript-usability) describes the possibility to be used with JavaScript.
 
-For non-technical Requirements, the user (developer/...) needs common necessities for coding (computer, elligible IDE, ...). Also a Windows operating system newer than Windows XP should be used. Different operating systems can work, but were not tested for coding. Use at your own risk!
+## Prerequisites
+The user (developer/...) needs :  
+* common necessities for coding (computer, elligible IDE, internet access, ...). 
+* a Windows operating system newer than Windows XP should be used. Different operating systems can work, but were not tested for coding. Use at your own risk!
 
 ## Dependencies  
 1. This module needs an IDE to build dll files (e.g. [Visual Studio Community](https://visualstudio.microsoft.com/vs/community/))  
