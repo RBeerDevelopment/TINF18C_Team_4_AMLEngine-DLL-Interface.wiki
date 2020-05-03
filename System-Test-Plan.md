@@ -98,8 +98,7 @@ No budget is required for testing.
 |:--|:--|:--|
 |1|Install Visual Studio Community or Enterprise Microsoft. |The editor can be started.|
 |2|Download the wrapper instructions from the official github repository of this project or open it in the browser|The wrapper documentation can be opened to read.|
-|3|Follow the wrapper instructions|A code example using the AMLEngine.dll is ready to 
-compile.|
+|3|Follow the wrapper instructions|A code example using the AMLEngine.dll is ready to compile.|
 |4|Compile the code with help of the wrapper instructions.|An executable is built by the compiler tools.|
 |5|Run the executable.|The executable runs.|
 
