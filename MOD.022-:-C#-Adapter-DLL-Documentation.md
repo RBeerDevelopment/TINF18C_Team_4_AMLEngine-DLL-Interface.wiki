@@ -1,4 +1,3 @@
-# C++ Wrapper
 ## Introduction
 This module provides a helper DLL to the node package of this project (<MOD.021>). It enables access to many AMLEngine functionalities without using C# or the AMLEngine itself. In this project this module can be viewed as an interface between JavaScript(Node project) and the AMLEngine.dll, altough in theory it could be used from within different projects.
  
