@@ -38,9 +38,9 @@ The C++ Wrapper has to enable the developer to use the Amlengine.dll in his proj
 
 # 6. Test execution strategy
 Since this is a Test for a new Software Product, a full test is required. The test should be divided in the following phases:
-## 6.1 Javascript Wrapper
-## 6.2 Console Application
-## 6.3 C++ Wrapper
+#### 6.1 Javascript Wrapper
+#### 6.2 Console Application
+#### 6.3 C++ Wrapper
 
 Since the Javascript Wrapper is the least tested Product (13.04.2020), it will be the first to be tested.
 After that the Console Application shall be tested, as it is the second most complex Product of the Project.
@@ -111,8 +111,8 @@ No budget is required for testing.
 |1|Yes|Yes|
 |2|Yes||No? Instruction was to open the documentation and read its contents|
 |3|In 2_download_aml_engine.md Step 4: After clicking "Add reference..." No "Browse" clickable|No|
-|4|Couldnâ€™t be done without previous step|No|
-|5|Couldnâ€™t be done without previous step|No|
+|4|Couldn't be done without previous step|No|
+|5|Couldn't be done without previous step|No|
 
 
 
@@ -131,7 +131,7 @@ No budget is required for testing.
 |Step|Action|Expected Result|
 |:--|:--|:--|
 |1|Make sure to have all the required software installed. (See 7.3)|n/a|
-|2|Run the command "npm i amlenginewrapper --save"|Success message is displayed and the package is added to the package.json file|
+|2|Run the command ``npm i amlenginewrapper --save``|Success message is displayed and the package is added to the package.json file|
 |3|Invoke the interactive node terminal using the command "node"|The console displays the message "Welcome to Node.js"|
 |4|Write the command "wrapper=require('amlenginewrapper');"|The package is imported without any error messages|
 
@@ -147,8 +147,7 @@ No budget is required for testing.
 |Step|Action|Expected Result|
 |:--|:--|:--|
 |1|Make sure to have all the required software installed. (See 7.3)|n/a|
-|2|Run the command "npm i amlenginewrapper --save"|Success message is displayed and the package is added to the 
-package.json file|
+|2|Run the command ``npm i amlenginewrapper --save``|Success message is displayed and the package is added to the package.json file|
 |3|Invoke the interactive node terminal using the command "node"|The console displays the message "Welcome to Node.js"|
 |4|Write the command "wrapper=require('amlenginewrapper');"|The package is imported without any error messages| 
 |5|Enter the test data specified below.|The output matches the expected result.|
@@ -180,25 +179,20 @@ package.json file|
 |Step|Action|Expected Result|
 |:--|:--|:--|
 |1|Make sure to have all the required software installed. (See 7.3)|n/a|
-|2|Run the command "npm install AMLEngineDLLWrapper --save"|Success message is displayed and the package is added to the package.json file|
+|2|Run the command ``npm install AMLEngineDLLWrapper --save``|Success message is displayed and the package is added to the package.json file|
 |3|Invoke the interactive node terminal using the command "node"|The console displays the message "Welcome to Node.js"|
 |4|Write the command "wrapper=require('amlenginewrapper');"|The package is imported without any error messages|
-|5|Enter the test data specified below using the following syntax:|wrapper.<function>(<parameters>);|The output 
-matches the expected result.|
+|5|Enter the test data specified below using the following syntax:<br> ``wrapper.<function>(<parameters>);``|The output matches the expected result.|
 
 ### Testdata: Supported functions
 |Nr.|function|parameter(s)|Expected result|
 |:--|:--|:--|:--|
 |1|appendToInstanceHierarchy|wrapper.appendToInstanceHierarchy("pathToAMLFile", "nameOfAppend", "internalElement")|No errors thrown. New element is appended in the given aml file.|
 |2|getInstanceHierarchy|wrapper.getInstanceHierarchy("pathToAMLFile", "indexOfInstanceHierarchyToGet")|No exceptions thrown. Instance hierarchy is printed to the console|
-|3|createSystemUnitClass|wrapper.createSystemUnitClass( 
-"pathToAMLFile", "nameOfNewUnitClassLib", "nameOfNewUnitClass", "indexOfInstanceHierarchy )|No errors thrown. New system unit class is stored in the given aml file.|
-|4|createInterfaceClass|wrapper.createInterfaceClass( "pathToAMLFile", "nameOfNewInterfaceClass",|"nameOfNewInterface")|No errors thrown. New interface class is stored 
-in the given aml file.|
-|5|appendInstanceElement|wrapper.appendInstanceElement("pathToAMLFile", "indexOfInstanceHierarchy", "nameOfNewElement")|No errors. New elements are stored in the given 
-aml file.|
-|6|renameElement|wrapper.renameElement ( "pathToAMLFile",  "indexOfInstanceElementToChange", "theNewNameToUse",|"nameOfInternalElementToRename")|No errors. New data is 
-stored in the element in the given aml file.|
+|3|createSystemUnitClass|wrapper.createSystemUnitClass("pathToAMLFile", "nameOfNewUnitClassLib", "nameOfNewUnitClass", "indexOfInstanceHierarchy )|No errors thrown. New system unit class is stored in the given aml file.|
+|4|createInterfaceClass|wrapper.createInterfaceClass( "pathToAMLFile", "nameOfNewInterfaceClass",|"nameOfNewInterface")|No errors thrown. New interface class is stored in the given aml file.|
+|5|appendInstanceElement|wrapper.appendInstanceElement("pathToAMLFile", "indexOfInstanceHierarchy", "nameOfNewElement")|No errors. New elements are stored in the given aml file.|
+|6|renameElement|wrapper.renameElement ( "pathToAMLFile",  "indexOfInstanceElementToChange", "theNewNameToUse",|"nameOfInternalElementToRename")|No errors. New data is stored in the element in the given aml file.|
 |7|validate|wrapper.validate( "pathToAMLFile")|The console prints problems in the aml file syntax.|
 |8|repair|wrapper.repair( "pathToAMLFile")|All syntax-based problems get repaired in the aml file given.|
 
@@ -217,14 +211,12 @@ stored in the element in the given aml file.|
 |Step|Action|Expected Result|
 |:--|:--|:--|
 |1|Download and start the Console Application in Windows 10|A Console Application should start and the Main Menu should appear|
-|2|Check if the Main Menu is written correctly and that 
-the UI is user friendly and understandable.|It should be user friendly, understandable and correct.|
+|2|Check if the Main Menu is written correctly and that the UI is user friendly and understandable.|It should be user friendly, understandable and correct.|
 |3|Check if the Options Menu is written correctly and that the UI is user friendly and understandable.|It should be user friendly, understandable and correct.|
 |4|Check if the Validation Menu is written correctly and that the UI is user friendly and understandable. For this a File from Example Files should be verified.|It should be user friendly, understandable and correct.|  
 |5|Check if the DeCompress Menu is written correctly and that the UI is user friendly and understandable. For this a AMLX File from Example Files should be used.|It should be user friendly, understandable and correct.|
 |6|Check if the Compress Menu is written correctly and that the UI is user friendly and understandable. For this the Files from Step 5 should be Compressed.|It should be user friendly, understandable and correct.|
-|7|Repeat Steps 1-6 in Windows 7 if possible.|It should 
-work the same as with Windows 10|
+|7|Repeat Steps 1-6 in Windows 7 if possible.|It should work the same as with Windows 10|
 
 
 ### Testdata: Example Files
@@ -243,11 +235,9 @@ work the same as with Windows 10|
 ### Test Steps
 |Step|Action|Expected Result|
 |:--|:--|:--|
-|1|Do Step 2 and 3 with all Combinations of the Options 
-(both off, one of the other on etc.)||
+|1|Do Step 2 and 3 with all Combinations of the Options (both off, one of the other on etc.)||
 |2|Validate a correct File using the Validation Menu.|It should validate correctly.|
-|3|Validate an incorrect File using the Validation Menu. Try both Options, if possible, 
-of Repair the Error and Override the old File. (Depending on the set Option from the Menu)|It should show an error and the option to Repair it. (Depending on the set Options from the Menu)|
+|3|Validate an incorrect File using the Validation Menu. Try both Options, if possible, of Repair the Error and Override the old File. (Depending on the set Option from the Menu)|It should show an error and the option to Repair it. (Depending on the set Options from the Menu)|
 
 ### Testdata: Example Files
 |Step|Instructions Understandable|Instructions lead to expected Result|Comments (Which File was used etc.)|  
@@ -269,8 +259,7 @@ of Repair the Error and Override the old File. (Depending on the set Option from
 |:--|:--|:--|
 |1|Go to the Decompress Menu and Decompress an AMLX File (you can use the File in Example Files but you don't have to).|The File should be Decompressed successfully.|
 |2|Go to the Compress Menu and Compress one File. (You can use the Files from the DeCompression if you want to, but you don't have to)|The File should be Compressed successfully.|
-|3|Go to the Compress Menu and Compress two or more Files, but don't use a ClassModel. (You can use the Files from the DeCompression if you want to, but you don't have to)|The 
-Files should be Compressed successfully.|
+|3|Go to the Compress Menu and Compress two or more Files, but don't use a ClassModel. (You can use the Files from the DeCompression if you want to, but you don't have to)|The Files should be Compressed successfully.|
 |4|Go to the Compress Menu and Compress two or more Files and use a ClassModel. (You can use the Files from the DeCompression if you want to, but you don't have to)|The Files should be Compressed successfully.|
 
 ### Testdata: Example Files
