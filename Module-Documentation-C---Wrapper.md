@@ -28,5 +28,5 @@ Nevertheless, here is the list:
 
 # Technical overview
 This module is fully written in markdown.  
-The recommended entry point is the introduction main file.
+The recommended entry point is the [introduction main file](https://github.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/blob/master/SOURCE/MOD_010_C%2B%2BWrapper/docs/introcution.md).
 The overall structure of the wrapper is explained there.
