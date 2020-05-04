@@ -8,7 +8,7 @@ This module includes just the DeCompressor class File. Also the Files that shoul
 These are the current methods of the DeCompressor Class:  
 | Function name              | Description                        |
 |----------------------------|------------------------------------|
-| "Compress" |  This Funktion creates a new AMLX File with its given Files. |
+| "Compress" |  This Function creates a new AMLX File with its given Files. |
 | "DeCompress" | This Functions decompresses an AMLX File. |
 
 There's three parameters to give to the Compress Function:
