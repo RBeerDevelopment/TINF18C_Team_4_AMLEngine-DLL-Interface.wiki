@@ -132,8 +132,8 @@ No budget is required for testing.
 |:--|:--|:--|
 |1|Make sure to have all the required software installed. (See 7.3)|n/a|
 |2|Run the command ``npm i amlenginewrapper --save``|Success message is displayed and the package is added to the package.json file|
-|3|Invoke the interactive node terminal using the command "node"|The console displays the message "Welcome to Node.js"|
-|4|Write the command "wrapper=require('amlenginewrapper');"|The package is imported without any error messages|
+|3|Invoke the interactive node terminal using the command ``node``|The console displays the message "Welcome to Node.js"|
+|4|Write the command ``wrapper=require('amlenginewrapper');``|The package is imported without any error messages|
 
 ## 11.2.2. <TC-002-002> Valid call and invalid call handling
 |Term|Value|
@@ -148,8 +148,8 @@ No budget is required for testing.
 |:--|:--|:--|
 |1|Make sure to have all the required software installed. (See 7.3)|n/a|
 |2|Run the command ``npm i amlenginewrapper --save``|Success message is displayed and the package is added to the package.json file|
-|3|Invoke the interactive node terminal using the command "node"|The console displays the message "Welcome to Node.js"|
-|4|Write the command "wrapper=require('amlenginewrapper');"|The package is imported without any error messages| 
+|3|Invoke the interactive node terminal using the command ``node``|The console displays the message "Welcome to Node.js"|
+|4|Write the command ``wrapper=require('amlenginewrapper');``|The package is imported without any error messages| 
 |5|Enter the test data specified below.|The output matches the expected result.|
 
 
@@ -180,8 +180,8 @@ No budget is required for testing.
 |:--|:--|:--|
 |1|Make sure to have all the required software installed. (See 7.3)|n/a|
 |2|Run the command ``npm install AMLEngineDLLWrapper --save``|Success message is displayed and the package is added to the package.json file|
-|3|Invoke the interactive node terminal using the command "node"|The console displays the message "Welcome to Node.js"|
-|4|Write the command "wrapper=require('amlenginewrapper');"|The package is imported without any error messages|
+|3|Invoke the interactive node terminal using the command ``node``|The console displays the message "Welcome to Node.js"|
+|4|Write the command ``wrapper=require('amlenginewrapper');``|The package is imported without any error messages|
 |5|Enter the test data specified below using the following syntax:<br> ``wrapper.<function>(<parameters>);``|The output matches the expected result.|
 
 ### Testdata: Supported functions
