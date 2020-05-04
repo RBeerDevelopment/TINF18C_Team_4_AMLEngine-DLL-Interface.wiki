@@ -105,18 +105,6 @@ No budget is required for testing.
 |4|Compile the code with help of the wrapper instructions.|An executable is built by the compiler tools.|
 |5|Run the executable.|The executable runs.|
 
-### Testdata: TC-001-001
-|Dataset Nr|Instructions Understandable|Instructions lead to a full correct executable|
-|:--|:--|:--|
-|1|Yes|Yes|
-|2|Yes||No? Instruction was to open the documentation and read its contents|
-|3|In 2_download_aml_engine.md Step 4: After clicking "Add reference..." No "Browse" clickable|No|
-|4|Couldn't be done without previous step|No|
-|5|Couldn't be done without previous step|No|
-
-
-
-
 
 # 11.2 Testsuite <TS-002 JS Wrapper>
 ## 11.2.1. <TC-002-001> Wrapper import
@@ -219,11 +207,6 @@ No budget is required for testing.
 |7|Repeat Steps 1-6 in Windows 7 if possible.|It should work the same as with Windows 10|
 
 
-### Testdata: Example Files
-|Step|Instructions Understandable|Instructions lead to expected Result|Comments (Which File was used etc.)|  
-|:--|:--|:--|:--|
-
-
 ## 11.3.2. <TC-003-002> Validation Test
 |Term|Value|
 |:--|:--|
@@ -238,12 +221,6 @@ No budget is required for testing.
 |1|Do Step 2 and 3 with all Combinations of the Options (both off, one of the other on etc.)||
 |2|Validate a correct File using the Validation Menu.|It should validate correctly.|
 |3|Validate an incorrect File using the Validation Menu. Try both Options, if possible, of Repair the Error and Override the old File. (Depending on the set Option from the Menu)|It should show an error and the option to Repair it. (Depending on the set Options from the Menu)|
-
-### Testdata: Example Files
-|Step|Instructions Understandable|Instructions lead to expected Result|Comments (Which File was used etc.)|  
-|:--|:--|:--|:--|
-
-
 
 
 ## 11.3.3. <TC-003-003> (De-)Compression Test
@@ -262,11 +239,6 @@ No budget is required for testing.
 |3|Go to the Compress Menu and Compress two or more Files, but don't use a ClassModel. (You can use the Files from the DeCompression if you want to, but you don't have to)|The Files should be Compressed successfully.|
 |4|Go to the Compress Menu and Compress two or more Files and use a ClassModel. (You can use the Files from the DeCompression if you want to, but you don't have to)|The Files should be Compressed successfully.|
 
-### Testdata: Example Files
-|Step|Instructions Understandable|Instructions lead to expected Result|Comments (Which File was used etc.)|  
-|:--|:--|:--|:--|
-
-
 
 ## 11.3.4. <TC-003-004> Import Test
 |Term|Value|
@@ -281,7 +253,3 @@ No budget is required for testing.
 |:--|:--|:--|
 |1|The Console Application has the following Parameters:<br> - path and a valid path after that<br> - validate -> declares that the File should be validated<br> - compress -> declares that the File should be compressed This can look like this: ``ConsoleApplication.exe --path C:\File.aml -- validate`` The First Test Step is that you should Test the Functionality with a valid path and every combination (no parameters, all parameters etc.)|The Console Application should give correct Errors and work correctly.|
 |2|Test the Functionality with an invalid path and every combination of parameters|The Console Application should give correct Errors.|
-
-### Testdata: Example Files
-|Step|Instructions Understandable|Instructions lead to expected Result|Comments (Which File was used etc.)|  
-|:--|:--|:--|:--|
