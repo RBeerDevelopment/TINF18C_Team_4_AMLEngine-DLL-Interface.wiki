@@ -7,6 +7,9 @@ In order to use this module the following prerequisites should be met:
 * The developer should use Windows 10 as their operating system
 * .NET Framework Version 4.7 (other versions could be used, but were not tested)
 
+## Dependencies
+This module depends on the AMLEngine module and on all of its dependencies. AMLEngine 2.1 was used during development.
+
 ## Communication with other modules/Interface  
 In this project, this module is used as the Class that Compresses or De-Compresses a given AML or AMLX Document. It only Communicates with the Console, the AML-Engine and other Standart C# Objects over its COM-Interfaces.
 
