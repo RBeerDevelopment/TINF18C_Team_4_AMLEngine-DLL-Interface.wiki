@@ -3,7 +3,7 @@ This module is part of [MOD.030 - Console Application](https://github.com/RBeerD
 
 ## Requirements:
 The following requirements are covered by this module:
-* [lnik](https://github.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/wiki/System-Requirements#26-lf60de-compression)
+* [/LF60/(De-)Compression](https://github.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/wiki/System-Requirements#26-lf60de-compression)
 
 ## Prerequisites
 In order to use this module the following prerequisites should be met:
