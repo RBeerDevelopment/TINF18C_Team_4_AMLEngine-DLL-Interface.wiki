@@ -31,8 +31,7 @@ As described above, the most important function is the Invoke function in the Cl
 | "instancehierarchy_get" | This function returns a hierarchy element as string. It needs a path to the AML file and an indexer string, that contains either a number/string to find an internal element or a tuple (e.g. (Name:"Version", Value:"1.0")|
 | "create_systemunitclass" | This function creates a new system unit class. Needed as payload are "unitclasslib_name", "unitclass_name" and "indexer" as above and the path to the aml file. |
 | "create_interfaceclass" | This function creates a new interface class. It needs the same payload as the create_systemunitclass example above, but instead of "unitclasslib_name" it needs "interface_classname" and instead of "unitclass_name" it needs "iface_name" |
-| "change_data" | This function rewrites the content of a given element. It needs the path to the AML file as "path", an "indexer" as in the examples above, that references the element to be changed and "data" as new data to write to the element. |
-| "search_and_change_content" | This function does the same as "change_data", but instead of an actual index, it searches through the whole document and changes the data of a found element. Payload consists of the same keys as "change_data", but instead of the indexer, it needs a "searchWord" |
+| "rename_element" | This function renames an internal element to signify its change in function for example. Payload consists of an "indexer" (e.g. name of an instance hierarchy element), an "ie" key containing the name of the element to change and a "newName" key containing the new name of the element. |
 | "validate" | This function simply validates a file on a given path ("path" key must be given) |
 | "repair" | This function validates and repairs a given document. The payload must contain a "path" variable to the aml file to repair |  
 
