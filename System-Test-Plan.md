@@ -161,7 +161,7 @@ No budget is required for testing.
 |3|Call - create_systemunitclass|wrapper.call("create_systemunitclass", "pathToAMLFile", {"unitclasslib_name": "nameOfNewUnitClassLib", "unitclass_name": "nameOfNewUnitClass", "indexer": "indexOfInstanceHierarchy })|No errors thrown. New system unit class is stored in the given aml file.|
 |4|Call - create_interfaceclass|wrapper.call("create_interfaceclass", "pathToAMLFile",|{"interface_classname": "nameOfNewInterfaceClass",|"iface_name": "nameOfNewInterface"})|No errors thrown. New interface class is stored in the given aml file.|
 |5|Call - instanceelement_append|wrapper.call("instanceelement_append", "pathToAMLFile", {"indexer": "indexOfInstanceHierarchy", "inElement": "nameOfNewElement"|No errors. New elements are stored in the given aml file.| 
-|6|Call - rename_element|wrapper.call("rename_element", "pathToAMLFile", { "indexer":"indexOfInstanceElementToChange","newName": "theNewNameToUse",|"ie":"nameOfInternalElementToRename"})|No errors. New data is stored in the element in the given aml file.|
+|6|Call - rename_element|wrapper.call("rename_element", "pathToAMLFile", { "indexer":"indexOfInstanceElementToChange","newName": "theNewNameToUse","ie":"nameOfInternalElementToRename"})|No errors. New data is stored in the element in the given aml file.|
 |7|Call - validate|wrapper.call("validate", "pathToAMLFile", {})|The console prints problems in the aml file syntax.|
 |8|Call - repair|wrapper.call("repair", "pathToAMLFile", {})|All syntax-based problems get repaired in the aml file given.|
 
