@@ -1,3 +1,6 @@
+## Introduction
+This module is part of [MOD.030 - Console Application](https://github.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/wiki/System-Architecture#mod030-console-application). It contains the  (De-)Compressor functionalities.
+
 ## Prerequisites
 In order to use this module the following prerequisites should be met:
 * The developer should have a working computer that can access the internet
