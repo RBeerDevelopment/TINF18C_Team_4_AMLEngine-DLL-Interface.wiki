@@ -2,6 +2,7 @@
 This module is part of [MOD.030 - Console Application](https://github.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/wiki/System-Architecture#mod030-console-application). It contains the  (De-)Compressor functionalities.
 
 ## Requirements:
+The following requirements are covered by this module:
 * [lnik](https://github.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/wiki/System-Requirements#26-lf60de-compression)
 
 ## Prerequisites
