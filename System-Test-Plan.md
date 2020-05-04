@@ -192,7 +192,7 @@ No budget is required for testing.
 |3|createSystemUnitClass|wrapper.createSystemUnitClass("pathToAMLFile", "nameOfNewUnitClassLib", "nameOfNewUnitClass", "indexOfInstanceHierarchy )|No errors thrown. New system unit class is stored in the given aml file.|
 |4|createInterfaceClass|wrapper.createInterfaceClass( "pathToAMLFile", "nameOfNewInterfaceClass","nameOfNewInterface")|No errors thrown. New interface class is stored in the given aml file.|
 |5|appendInstanceElement|wrapper.appendInstanceElement("pathToAMLFile", "indexOfInstanceHierarchy", "nameOfNewElement")|No errors. New elements are stored in the given aml file.|
-|6|renameElement|wrapper.renameElement ( "pathToAMLFile",  "indexOfInstanceElementToChange", "theNewNameToUse",|"nameOfInternalElementToRename")|No errors. New data is stored in the element in the given aml file.|
+|6|renameElement|wrapper.renameElement ( "pathToAMLFile",  "indexOfInstanceElementToChange", "theNewNameToUse","nameOfInternalElementToRename")|No errors. New data is stored in the element in the given aml file.|
 |7|validate|wrapper.validate( "pathToAMLFile")|The console prints problems in the aml file syntax.|
 |8|repair|wrapper.repair( "pathToAMLFile")|All syntax-based problems get repaired in the aml file given.|
 
