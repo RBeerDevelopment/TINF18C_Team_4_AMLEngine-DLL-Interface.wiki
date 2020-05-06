@@ -24,4 +24,4 @@ Edge.js is used as an interface between this module and the C# Adapter. The only
 
 # Technical Overview
 This module is only made up of one important file, which defines, how a function call using Edge.js and our adapter is made. This file also contains library of all supported functions, which helps the developer by declaring which parameters are required.<br />
-As a reminder, a guide on how to use this module can be found [here](https://www.npmjs.com/package/amlenginewrapper/v/1.0.1).
+As a reminder, a guide on how to use this module can be found [here](https://www.npmjs.com/package/amlenginewrapper).
