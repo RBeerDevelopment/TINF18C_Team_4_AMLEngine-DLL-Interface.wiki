@@ -9,27 +9,27 @@ The following requirements are covered by this module:
 In order to use this module the following prerequisites should be met:
 * The developer should have a working computer that can access the internet
 * The developer should use Windows 10 as their operating system
-* .NET Framework Version 4.7 (other versions could be used, but were not tested)
+* The developer should use the .NET Framework Version 4.7 (other versions could be used, but were not tested)
 
 ## Dependencies
 This module depends on the AMLEngine module and on all of its dependencies. AMLEngine 2.1 was used during development.
 
 ## Communication with other modules/Interface  
-In this project, this module is used as the Class that Validates a given AML Document. It only Communicates with the Console, the AML-Engine and other Standart C# Objects over its COM-Interfaces.
+In this project, this module is used as the class that validates a given AML document. It only communicates with the console, the AML-Engine and other standard C# objects over its COM-Interfaces.
 
 ## Technical overview
 ### File Structure
-This module includes just the Validator class File. Also a AML-File needs to exists somewhere on the Users connected Drives.
+This module only consists of the validator class file. Also a AML-File needs to exists somewhere on the users connected drives.
 ### Important Functions and Variables  
-The most important function is the validate Function in the Validator.cs file. These are the current methods of the Validator Class:  
+The most important function is the validate function in the Validator.cs file. These are the current methods of the validator class:  
 | Function name              | Description                        |
 |----------------------------|------------------------------------|
-| "Validator (Konstruktor)" |  This Funktion creates a new Validator Object, that can validate AML-Documents.|
-| "validate" | This Functions validates and corrects the given AML-Document |
+| "Validator (Constructor)" |  This funktion creates a new validator object, that can validate AML-Documents.|
+| "validate" | This functions validates and corrects the given AML-Document |
 
-There's three parameters to give to this validate function:
+There are three parameters to give to this validate function:
 | Parameter   | Prameter Description |
 |-------------|-------------------------------------------------------------------------------------------------|
-| doc | This contains the AML Document (wrapped in the CAEXDocument Class of the AML-Engine) that should be validated. |
-| path | This contains the String of the Path of the Document that should be validated. |
-| ref Options | This contains the reference to the Options Object, that defines, how the AML Document should be validated |
+| doc | This parameter contains the AML Document (wrapped in the CAEXDocument class of the AML-Engine) that should be validated. |
+| path | This parameter contains a string with the path to the document that should be validated. |
+| ref Options | This parameter contains the reference to the options object, that defines, how the AML-Document should be validated |
