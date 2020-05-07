@@ -5,16 +5,16 @@ This module is one of two modules that make up the bigger JS Wrapper module ([MO
 
 # Requirements
 The following requirements are covered by this module:
-* [/LF30/Javascript Functions](https://github.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/wiki/System-Requirements#23-lf30javascript-functions)
-* [/LF40/Javascript Usability](https://github.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/wiki/System-Requirements#23-lf30javascript-usability)
+- [/LF30/Javascript Functions](https://github.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/wiki/System-Requirements#23-lf30javascript-functions)
+- [/LF40/Javascript Usability](https://github.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/wiki/System-Requirements#23-lf30javascript-usability)
 
 # Prerequisites
 In order to use this module the following prerequisites should be met:
-* The developer should have a working computer that can access the internet
-* The developer should use Windows 10 as their operating system
-* The developer should have Node.js version 12.14.1 or higher installed
-* The developer should have NPM version 6.13.7 or higher installed
-* The developer should have at least some basic experience with Node.js
+- The developer should have a working computer that can access the internet
+- The developer should use Windows 10 as their operating system
+- The developer should have Node.js version 12.14.1 or higher installed
+- The developer should have NPM version 6.13.7 or higher installed
+- The developer should have at least some basic experience with Node.js
 
 # Dependencies
 This module depends on the Edge.js NPM-Module and on all of its dependencies. Edge.js Version 13.0.1 was used during development.
