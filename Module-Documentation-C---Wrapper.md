@@ -11,7 +11,7 @@ The following requirements are covered by this module:
 [/LF20/C++ usability](https://github.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/wiki/System-Requirements#22-lf20c-usability)
 
 # Prerequisites
-The module guid provides all necessary information. However some ``background knowledge`` about coding is highly recommended.
+The module guide provides all necessary information. However some ``background knowledge`` about coding is highly recommended.
 Preposterously, here will be pointed out that a ``computer with internet connection`` is required.
 This working device should have the ``windows operating system`` for the best outcome.
 
