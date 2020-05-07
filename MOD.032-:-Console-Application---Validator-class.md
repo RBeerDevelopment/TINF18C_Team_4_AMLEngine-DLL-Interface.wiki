@@ -19,7 +19,7 @@ In this project, this module is used as the class that validates a given AML doc
 
 ## Technical overview
 ### File Structure
-This module only consists of the validator class file. Also a AML-File needs to exists somewhere on the users connected drives.
+This module only consists of the validator class file. Also an AML-File needs to exists somewhere on the users connected drives.
 ### Important Functions and Variables  
 The most important function is the validate function in the Validator.cs file. These are the current methods of the validator class:  
 | Function name              | Description                        |
