@@ -1,6 +1,6 @@
 # 1. Introduction
 
-The goal of this project is to develop software which facilitates the usage of the AMLEngineVersion 2.1 [[1]](./sas.md#6-references)  in the programming languages C++ and JavaScript.
+The goal of this project is to develop software which facilitates the usage of the AMLEngineVersion 2.1 [[1]](./System-Architecture#6-references)  in the programming languages C++ and JavaScript.
 In the case of JavaScript to achieve this, the functionality shall be provided in the form of code, which can be used in other projects to interface with the AML.Engine.dll.
 For C++ however, the wrapper is a collection of instructions and examples on how to use the AML.Engine.dll, not actual code with which other software interfaces.
 The application also provides a console-application tool, which validates and (de)compresses AMLX files.
@@ -14,7 +14,7 @@ The console application on the other hand is run in an environment where a user 
 ## 2.2 Software Environment
 The C++ wrapper instructions shall explain how to use the AML.Engine.dll in C++ projects running on devices with the .NET Framework version 4.7 or 4.8 installed.
 It explains the usage with the Microsoft C++Compiler.
-The JavaScript wrapper shall allow the usage of the AML.Engine.dll in Node.js [[2]](./sas.md#6-references) projects targeting Node.js version 12.x.x LTS on devices with access to .NET Framework version 4.7 or 4.8.
+The JavaScript wrapper shall allow the usage of the AML.Engine.dll in Node.js [[2]](./System-Architecture#6-references) projects targeting Node.js version 12.x.x LTS on devices with access to .NET Framework version 4.7 or 4.8.
 The console application shall be usable on devices on which .NET Framework 4.7 or 4.8 is available.
 Furthermore, both wrappers as well as the console application require the already imported Aml.Engine.dll in version 1.3.6 against which they have been developed.
 Newer versions may be supported but are not guaranteed to do so.
@@ -57,7 +57,7 @@ They start from installing all necessary dependencies.
 The JavaScript wrapper is source code which allows to use functionality from the AML.Engine.dll in the JavaScript runtime environment Node.js.
 Therefore,it can invoke methods from the AML.Engine.dll.
 Additionally, a small number of examples will be provided.
-This source code can easily integrate in one’s project with the Node package manager [[3]](./sas.md#6-references).
+This source code can easily integrate in one’s project with the Node package manager [[3]](./System-Architecture#6-references).
 
 The console application includes a module for validating an AML file.
 This module uses functions included in the AMLEngine to analyse the file and issue an error message that contains the reason for the error and the line number on which the error occurred.
