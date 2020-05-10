@@ -1,14 +1,16 @@
 # 1. Scope
-The STP (System Test Plan) specifies the test strategy and test planning. It references tests to be performed to verify the accordance of the demanded features given by the SRS (System Requirements Specification) to the implemented features. The document derived from the STP is the STR (System Test Report) where additionally the results are given.
+The STP (System Test Plan) specifies the test strategy and test planning. It references tests to be performed to verify the accordance of the demanded features given by the SRS [1]() (System Requirements Specification) to the implemented features. The document derived from the STP is the STR (System Test Report) where additionally the results are given.
 
 # 2. Glossary
 |Abbreviation|Description|
 |:--:|:--:|
-|TC|Testcase|
-|CLI|Command User Interface|
 |AML|AutomationML|
 |AMLX|AutomationMLContainer|
-|DLL|Dynamic Linked Library|
+|CLI|Command User Interface|
+|TC|Testcase|
+
+
+
 
 # 3. Product names and attributes
 The following test objects must be verified:
@@ -81,6 +83,7 @@ No budget is required for testing.
 
 # 10. References/Standards
 [1] [SRS TINF18C AMLEngine-DLL Interfaces](https://github.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/wiki/System-Requirements)
+[2] [STR TINF18C AMLEngine-DLL Interfaces](https://github.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/wiki/System-Test-Report)
 
 
 
