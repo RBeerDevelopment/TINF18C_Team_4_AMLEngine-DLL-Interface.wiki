@@ -1,5 +1,5 @@
 # 1. Scope
-The STP (System Test Plan) specifies the test strategy and test planning. It references tests to be performed to verify the accordance of the demanded features given by the SRS [1]() (System Requirements Specification) to the implemented features. The document derived from the STP is the STR (System Test Report) where additionally the results are given.
+The STP (System Test Plan) specifies the test strategy and test planning. It references tests to be performed to verify the accordance of the demanded features given by the SRS [[1]](https://github.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/wiki/System-Test-Plan/_edit#10-referencesstandards) (System Requirements Specification) to the implemented features. The document derived from the STP is the STR [[2]](https://github.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/wiki/System-Test-Plan/_edit#10-referencesstandards) (System Test Report) where additionally the results are given.
 
 # 2. Glossary
 |Abbreviation|Description|
@@ -7,10 +7,8 @@ The STP (System Test Plan) specifies the test strategy and test planning. It ref
 |AML|AutomationML|
 |AMLX|AutomationMLContainer|
 |CLI|Command User Interface|
+|DLL|Dynamic Linked Library|
 |TC|Testcase|
-
-
-
 
 # 3. Product names and attributes
 The following test objects must be verified:
@@ -18,7 +16,7 @@ The following test objects must be verified:
 |:--|:--:|:--|:--|
 |1|Version 1.0|C++ Wrapper|Compiler settings to allow the usage of the AMLEngine.dll in a C++ project|
 |2|Build 1.0|AML Console Application|CLI for Validating and (De-)Compressing of AML Files|
-|3|Build 1.0|Javascript Wrapper|Wrapper for AmlEngine.dll in Node JS|
+|3|1.0.5|Javascript Wrapper|Wrapper for AmlEngine.dll in Node JS|
 
 # 4. Features
 |Req. - ID|Functionality|Prio|Testsuite ID|
@@ -34,7 +32,7 @@ The following test objects must be verified:
 # 5. Test preparation strategy
 The test Schematics is based on the project structure. A test suite for each individual use-case is created. They each contain several tests. In this project there are main test suits for the JS Wrapper, C++ Wrapper and the Console Application. 
 
-The JS Wrapper has to provide the AML functions. Each function has to validate the user input. Also there has to be checked whether all data needed is delivered. 
+The JS Wrapper has to provide the AML functions. Each function must validate the user input. Also, there should be checked whether all data needed is delivered. 
 
 The C++ Wrapper has to enable the developer to use the Amlengine.dll in his project. It has to be tested for full functionality and usability.
 
@@ -82,7 +80,7 @@ No budget is required for testing.
 |TS-003|Console Application|Joshua Franz|Krister Wolfhard|Markus Limbacher|
 
 # 10. References/Standards
-[1] [SRS TINF18C AMLEngine-DLL Interfaces](https://github.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/wiki/System-Requirements)
+[1] [SRS TINF18C AMLEngine-DLL Interfaces](https://github.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/wiki/System-Requirements)  
 [2] [STR TINF18C AMLEngine-DLL Interfaces](https://github.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/wiki/System-Test-Report)
 
 
