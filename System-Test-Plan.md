@@ -48,12 +48,13 @@ In the last step, the C++ Wrapper shall be tested.
 
 # 7. Testing setup
 # 7.1 Console Application
-The only Test equipment required is a fully functional Version of the Product.
+The only Test equipment required is a fully functional Version of the Product on a camputer with Windows 10 and .NET 4.7.1.
 
 # 7.2 C++ Wrapper
-The only Test equipment required is a fully functional Version of the Product.
+The only Test equipment required is a fully functional Version of the Product on a camputer with Windows 10 and .NET 4.7.1.
 
 # 7.3 JS Wrapper
+You need a computer with internet access and.NET 4.7.1.  
 To test this module the following software is required:
 - Node.js version 12.14.1 or higher
 - NPM version 6.13.7 or higher
@@ -205,7 +206,6 @@ No budget is required for testing.
 |4|Check if the Validation Menu is written correctly and that the UI is user friendly and understandable. For this a File from Example Files should be verified.|It should be user friendly, understandable and correct.|  
 |5|Check if the DeCompress Menu is written correctly and that the UI is user friendly and understandable. For this a AMLX File from Example Files should be used.|It should be user friendly, understandable and correct.|
 |6|Check if the Compress Menu is written correctly and that the UI is user friendly and understandable. For this the Files from Step 5 should be Compressed.|It should be user friendly, understandable and correct.|
-|7|Repeat Steps 1-6 in Windows 7 if possible.|It should work the same as with Windows 10|
 
 
 ## 11.3.2. <TC-003-002> Validation Test
@@ -219,7 +219,7 @@ No budget is required for testing.
 ### Test Steps
 |Step|Action|Expected Result|
 |:--|:--|:--|
-|1|Do Step 2 and 3 with all Combinations of the Options (both off, one of the other on etc.)||
+|1|From the start menu go to the “options” interface. There select the following parameters: <br/>1. “AutoRepair” <br/>2.“PrintAllVal” <br/>For best test coverage, try steps 2 and 3 with all 4 combinations. This means use the following settings: <br/>1 – false, 2 – false <br/>1 – true, 2 – false <br/>1 – false, 2 – true <br/>1 – true, 2 - true|The output from step 2 and 3 should be adjusted accordingly to the settings made in the options menu|
 |2|Validate a correct File using the Validation Menu.|It should validate correctly.|
 |3|Validate an incorrect File using the Validation Menu. Try both Options, if possible, of Repair the Error and Override the old File. (Depending on the set Option from the Menu)|It should show an error and the option to Repair it. (Depending on the set Options from the Menu)|
 
