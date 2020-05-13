@@ -5,7 +5,7 @@ The user will be guided through the steps of developing a small c++ application 
 The set of instructions should enable a developer to compile and run the project on several platforms.
 After this guide the developer can focus on coding c++ code with the Aml.Engine instead of worrying about environment difficulties.
 
-# Requirments
+# Requirements
 The following requirements are covered by this module:  
 [/LF10/C++ Functions](https://github.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/wiki/System-Requirements#21-lf10c-functions)  
 [/LF20/C++ usability](https://github.com/RBeerDevelopment/TINF18C_Team_4_AMLEngine-DLL-Interface/wiki/System-Requirements#22-lf20c-usability)
