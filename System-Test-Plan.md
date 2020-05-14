@@ -90,7 +90,7 @@ No budget is required for testing.
 # 11. Appendix: Test Cases
 
 # 11.1 Testsuite <TS-001 C++ Wrapper>
-## 11.1.1. <TC-001-001> (Follow Wrapper instructions)
+## 11.1.1. \<TC-001-001\> (Follow Wrapper instructions)
 |Term|Value|
 |:--|:--|
 |Testcase ID:|TC-001-001|
@@ -108,8 +108,8 @@ No budget is required for testing.
 |5|Run the executable.|The executable runs.|
 
 
-# 11.2 Testsuite <TS-002 JS Wrapper>
-## 11.2.1. <TC-002-001> Wrapper import
+# 11.2 Testsuite \<TS-002 JS Wrapper\>
+## 11.2.1. \<TC-002-001\> Wrapper import
 |Term|Value|
 |:--|:--|
 |Testcase ID:|TC-002-001|
@@ -125,7 +125,7 @@ No budget is required for testing.
 |3|Invoke the interactive node terminal using the command ``node``|The console displays the message "Welcome to Node.js"|
 |4|Write the command ``wrapper=require('amlenginewrapper');``|The package is imported without any error messages|
 
-## 11.2.2. <TC-002-002> Valid call and invalid call handling
+## 11.2.2. \<TC-002-002\> Valid call and invalid call handling
 |Term|Value|
 |:--|:--|
 |Testcase ID:|TC-002-002|
@@ -157,7 +157,7 @@ No budget is required for testing.
 
 
 
-## 11.2.3. <TC-002-003> Supported functions
+## 11.2.3. \<TC-002-003\> Supported functions
 |Term|Value|
 |:--|:--|
 |Testcase ID:|TC-002-003|
@@ -188,7 +188,7 @@ No budget is required for testing.
 
 
 
-# Testsuite <TS-003 Console Application>
+# Testsuite \<TS-003 Console Application\>
 ## 11.3.1. <TC-003-001> UI-Test
 |Term|Value|
 |:--|:--|
@@ -208,7 +208,7 @@ No budget is required for testing.
 |6|Check if the Compress Menu is written correctly and that the UI is user friendly and understandable. For this the Files from Step 5 should be Compressed.|It should be user friendly, understandable and correct.|
 
 
-## 11.3.2. <TC-003-002> Validation Test
+## 11.3.2. \<TC-003-002\> Validation Test
 |Term|Value|
 |:--|:--|
 |Testcase ID:|TC-003-002|
@@ -224,7 +224,7 @@ No budget is required for testing.
 |3|Validate an incorrect File using the Validation Menu. Try both Options, if possible, of Repair the Error and Override the old File. (Depending on the set Option from the Menu)|It should show an error and the option to Repair it. (Depending on the set Options from the Menu)|
 
 
-## 11.3.3. <TC-003-003> (De-)Compression Test
+## 11.3.3. \<TC-003-003\> (De-)Compression Test
 |Term|Value|
 |:--|:--|
 |Testcase ID:|TC-003-003|
@@ -241,7 +241,7 @@ No budget is required for testing.
 |4|Go to the Compress Menu and Compress two or more Files and use a ClassModel. (You can use the Files from the DeCompression if you want to, but you don't have to)|The Files should be Compressed successfully.|
 
 
-## 11.3.4. <TC-003-004> Import Test
+## 11.3.4. \<TC-003-004\> Import Test
 |Term|Value|
 |:--|:--|
 |Testcase ID:|TC-003-004|
