@@ -23,8 +23,8 @@ The needed test equipment for all the tests are specified in the [testing setup]
 
 # 5. Appendix: Test Cases
 
-## 5.1 Testsuite <TS-001 C++ Wrapper>
-### 5.1.1. <TC-001-001> (Follow Wrapper instructions)
+## 5.1 Testsuite \<TS-001 C++ Wrapper\>
+### 5.1.1. \<TC-001-001\> (Follow Wrapper instructions)
 |Term|Value|
 |:--|:--|
 |Testcase ID:|TC-001-001|
@@ -48,8 +48,8 @@ The needed test equipment for all the tests are specified in the [testing setup]
 |Testcase result:|PASS|
 
 
-## 5.2 Testsuite <TS-002 JS Wrapper>
-### 5.2.1. <TC-002-001> Wrapper import
+## 5.2 Testsuite \<TS-002 JS Wrapper\>
+### 5.2.1. \<TC-002-001\> Wrapper import
 |Term|Value|
 |:--|:--|
 |Testcase ID:|TC-002-001|
@@ -71,7 +71,7 @@ The needed test equipment for all the tests are specified in the [testing setup]
 |Date:|01.05.2020|
 |Testcase result:|PASS|
 
-### 5.2.2. <TC-002-002> Valid call and invalid call handling
+### 5.2.2. \<TC-002-002\> Valid call and invalid call handling
 |Term|Value|
 |:--|:--|
 |Testcase ID:|TC-002-002|
@@ -94,7 +94,7 @@ The needed test equipment for all the tests are specified in the [testing setup]
 |Date:|01.05.2020|
 |Testcase result:|PASS|
 
-### 5.2.3. <TC-002-003> Supported functions
+### 5.2.3. \<TC-002-003\> Supported functions
 |Term|Value|
 |:--|:--|
 |Testcase ID:|TC-002-003|
@@ -118,8 +118,8 @@ The needed test equipment for all the tests are specified in the [testing setup]
 |Testcase result:|PASS|
 
 
-## Testsuite <TS-003 Console Application>
-### 5.3.1. <TC-003-001> UI-Test
+## Testsuite \<TS-003 Console Application\>
+### 5.3.1. \<TC-003-001\> UI-Test
 |Term|Value|
 |:--|:--|
 |Testcase ID:|TC-003-001|
@@ -144,7 +144,7 @@ The needed test equipment for all the tests are specified in the [testing setup]
 |Testcase result:|PASS|
 
 
-### 5.3.2. <TC-003-002> Validation Test
+### 5.3.2. \<TC-003-002\> Validation Test
 |Term|Value|
 |:--|:--|
 |Testcase ID:|TC-003-002|
@@ -166,7 +166,7 @@ The needed test equipment for all the tests are specified in the [testing setup]
 |Testcase result:|PASS|
 
 
-### 5.3.3. <TC-003-003> (De-)Compression Test
+### 5.3.3. \<TC-003-003\> (De-)Compression Test
 |Term|Value|
 |:--|:--|
 |Testcase ID:|TC-003-003|
@@ -189,7 +189,7 @@ The needed test equipment for all the tests are specified in the [testing setup]
 |Testcase result:|PASS|
 
 
-### 5.3.4. <TC-003-004> Import Test
+### 5.3.4. \<TC-003-004\> Import Test
 |Term|Value|
 |:--|:--|
 |Testcase ID:|TC-003-004|
